@@ -33,3 +33,111 @@ footer {
 section {
   margin-bottom: 48px;
 }
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  max-width: 480px;
+  padding: 8px;
+  margin-bottom: 16px;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1px solid #e6dccf;
+  border-radius: 8px;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+header p {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card {
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e6dccf;
+  border-radius: 12px;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.info {
+  padding: 24px;
+  background-color: #f1e8dc;
+  border-radius: 12px;
+}
+@media (min-width: 700px) {
+  .hero {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .hero div,
+  .hero img {
+    flex: 1;
+  }
+
+  .cards {
+    flex-direction: row;
+  }
+
+  .card {
+    flex: 1;
+  }
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  footer div {
+    flex: 1;
+  }
+
+  .copyright {
+    width: 100%;
+  }
+}
