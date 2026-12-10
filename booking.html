@@ -24,18 +24,27 @@
         öppettid. Sällskap över 8 personer: ring oss.
       </p>
       <div>
-        <form>
+        <form id="booking-form" novalidate>
           <p>
             <label for="name">Namn</label>
             <input type="text" id="name" required />
+            <span class="error-message hidden" id="name-error"
+              >Skriv ditt namn.</span
+            >
           </p>
           <p>
             <label for="email">E-post</label>
             <input type="email" id="email" required />
+            <span class="error-message hidden" id="email-error"
+              >Skriv en e-post med @.</span
+            >
           </p>
           <p>
             <label for="date">Datum</label>
             <input type="date" id="date" required />
+            <span class="error-message hidden" id="date-error"
+              >Välj ett datum.</span
+            >
           </p>
           <p>
             <label for="time">Tid</label>
@@ -53,15 +62,19 @@
           <p>
             <label for="count">Antal personer</label>
             <input type="number" id="count" min="1" max="8" required />
+            <span class="error-message hidden" id="count-error"
+              >Välj 1–8 personer.</span
+            >
           </p>
           <p>
             <label for="message">Meddelande (frivilligt)</label>
             <textarea id="message" rows="4"></textarea>
           </p>
           <p>
-            <button>Skicka bokning</button>
+            <button class="button">Skicka bokning</button>
           </p>
         </form>
+        <p class="confirmation hidden" id="confirmation"></p>
         <aside class="info">
           <h2>Bra att veta</h2>
           <ul>
@@ -94,5 +107,6 @@
       </div>
       <p class="copyright">© Kafé Hörnet 2026</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

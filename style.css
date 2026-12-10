@@ -22,6 +22,7 @@ h3 {
 a {
   color: #b5502b;
 }
+
 header,
 main,
 footer {
@@ -102,10 +103,27 @@ img {
   flex-direction: column;
   gap: 24px;
 }
+
 .info {
   padding: 24px;
   background-color: #f1e8dc;
   border-radius: 12px;
+}
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  background-color: #b5502b;
+  border: 0;
+  border-radius: 8px;
+}
+
+.button:hover {
+  background-color: #8f3e20;
 }
 @media (min-width: 700px) {
   .hero {
@@ -140,4 +158,24 @@ img {
   .copyright {
     width: 100%;
   }
+}
+
+/* Formulärkontroll */
+.error-message {
+  display: block;
+  margin-top: -12px;
+  margin-bottom: 16px;
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.confirmation {
+  padding: 16px;
+  color: #ffffff;
+  background-color: #5e7f5a;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
 }
